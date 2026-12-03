@@ -1,0 +1,12 @@
+﻿credentials.json
+token.json
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.git-old-backup/
+.DS_Store
+Thumbs.db
