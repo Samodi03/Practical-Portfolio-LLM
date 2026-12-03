@@ -1,0 +1,5 @@
+PUSL 3205 is Large Language Models and Generative AI.
+The main topics include tool-using AI agents, Ollama, LangChain, memory, retrieval augmented generation (RAG), Google Calendar, n8n, APIs, OAuth, Google Sheets, Google Docs, and Gmail.
+Students learn to build agents that use calculators and local tools.
+University assistants can retrieve information, check calendars, create approved events, update student records, generate documents, and send notifications.
+Office information should be stored in the knowledge base and accessed through RAG search.
