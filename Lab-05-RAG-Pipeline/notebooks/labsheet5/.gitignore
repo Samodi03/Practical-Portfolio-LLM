@@ -1,0 +1,7 @@
+rag_env/
+__pycache__/
+chroma_db/
+data/*
+!data/.gitkeep
+documents/*
+*.pyc

@@ -1,0 +1,42 @@
+{
+  "dataset_version": 1,
+  "supporting_document": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+  "questions": [
+    {
+      "id": "approved-computing-degrees",
+      "question": "Which computing degrees are listed as approved by the University Grants Commission and Ministry of Higher Education?",
+      "reference_answer": "BSc in Management Information Systems (Special), BSc (Hons) in Software Engineering, BSc (Hons) in Computer Science, BSc (Hons) in Computer Networks, and BSc in Multimedia.",
+      "supporting_pages": [5]
+    },
+    {
+      "id": "mis-program-focus",
+      "question": "What are the main areas of focus of the Management Information Systems (Special) programme?",
+      "reference_answer": "It is an interdisciplinary programme focusing on computing and business. Graduates are prepared to use technology, people, and processes to improve operational efficiency and contribute to information-systems-based corporate decision making.",
+      "supporting_pages": [6]
+    },
+    {
+      "id": "software-engineering-guidelines",
+      "question": "Which guidelines inform the Software Engineering honours programme?",
+      "reference_answer": "The programme is designed in line with the latest ACM and IEEE guidelines for Software Engineering undergraduate awards.",
+      "supporting_pages": [9]
+    },
+    {
+      "id": "computer-science-outcome",
+      "question": "What graduate capabilities does the Computer Science honours programme aim to develop?",
+      "reference_answer": "It aims to develop computer professionals with a sound technical foundation in computer science and the ability to creatively apply computing and related technologies to practical problems.",
+      "supporting_pages": [12]
+    },
+    {
+      "id": "computer-networks-outcome",
+      "question": "What are the intended graduate capabilities of the Computer Networks honours programme?",
+      "reference_answer": "It aims to produce competent network professionals capable of developing and managing complex network systems, with skills and knowledge in core and emerging Computer Networks subject areas.",
+      "supporting_pages": [15]
+    },
+    {
+      "id": "multimedia-duration",
+      "question": "How long is the Multimedia degree, and what is its main emphasis?",
+      "reference_answer": "It is a three-year degree. Its main emphasis is conceptualization and ideation through the design process.",
+      "supporting_pages": [18]
+    }
+  ]
+}

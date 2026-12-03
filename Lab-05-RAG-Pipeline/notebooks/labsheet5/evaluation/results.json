@@ -1,0 +1,104 @@
+{
+  "dataset": "evaluation\\questions.json",
+  "note": "Retrieval metrics only; answer correctness requires human scoring against each reference answer.",
+  "modes": {
+    "dense": {
+      "recall_at_5": 1,
+      "mrr": 0.8889,
+      "mean_retrieval_latency_ms": 904.61,
+      "questions": [
+        {
+          "id": "approved-computing-degrees",
+          "recall_at_5": 1,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 948.37,
+          "first_relevant_rank": 3
+        },
+        {
+          "id": "mis-program-focus",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 884.18,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "software-engineering-guidelines",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 771.04,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "computer-science-outcome",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 1079.56,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "computer-networks-outcome",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 926.72,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "multimedia-duration",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 817.79,
+          "first_relevant_rank": 1
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_5": 1,
+      "mrr": 1.0,
+      "mean_retrieval_latency_ms": 837.3,
+      "questions": [
+        {
+          "id": "approved-computing-degrees",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 866.46,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "mis-program-focus",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 871.89,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "software-engineering-guidelines",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 808.85,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "computer-science-outcome",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 838.17,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "computer-networks-outcome",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 823.03,
+          "first_relevant_rank": 1
+        },
+        {
+          "id": "multimedia-duration",
+          "recall_at_5": 1,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 815.38,
+          "first_relevant_rank": 1
+        }
+      ]
+    }
+  }
+}
